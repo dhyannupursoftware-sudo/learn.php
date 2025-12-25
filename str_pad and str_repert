@@ -1,0 +1,11 @@
+<?php
+
+$str = "hello world";
+
+echo str_pad($str,20,".");
+
+
+?>
+
+
+

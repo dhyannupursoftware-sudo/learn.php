@@ -1,0 +1,7 @@
+<?php
+$you = ['hello','dhyan','prashuk','back']
+
+echo "<pre>";
+print_r( str_replace ("bhautik","mayank",$you));
+echo "</pre>";
+?>
